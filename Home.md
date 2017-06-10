@@ -1,3 +1,3 @@
 # usage examples
 
-Whole lot of zilch!
+Yep, whole lot of zilch!
