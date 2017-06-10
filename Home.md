@@ -1,7 +1,7 @@
 ## Accessing protected members
 
 ```js
-class ClassA extends AccessSpecifier {
+class Parent extends AccessSpecifier {
     constructor() {
         super();
         let a = this.$protected; // access protected namespace
@@ -9,7 +9,7 @@ class ClassA extends AccessSpecifier {
     }
 }
 
-class ClassB extends ClassA {
+class Child extends ClassA {
     constructor() {
         super();
         let a = this.$protected; // access protected namespace
@@ -21,18 +21,18 @@ class ClassB extends ClassA {
 ## Accessing private members
 
 ```js
-class ClassA extends AccessSpecifier {
+class Parent extends AccessSpecifier {
     constructor() {
         super();
-        let p = this.$private(ClassA); // access private namespace of ClassA
+        let p = this.$private(Parent); // access private namespace of class Parent
         p.msg = 'Hello World!'; // isolated value of the class
     }
 }
 
-class ClassB extends ClassA {
+class Child extends Parent {
     constructor() {
         super();
-        let p = this.$private(ClassB); // access private namespace of ClassB
+        let p = this.$private(Child); // access private namespace of class Child
         p.msg = 'New Message'; // isolated value of the class
     }
 }
