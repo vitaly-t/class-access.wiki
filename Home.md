@@ -13,7 +13,7 @@ class Child extends ClassA {
     constructor() {
         super();
         let a = this.$protected; // access protected namespace
-        a.msg = 'New Message'; // overrides what ClassA set
+        a.msg = 'New Message'; // override what class Parent set
     }
 }
 ```
