@@ -4,7 +4,7 @@
 class ClassA extends AccessSpecifier {
     constructor() {
         super();
-        var shared = this.$protected; // access protected derivation space
+        var shared = this.$protected; // access protected namespace
         shared.msg = 'Hello World!';
     }
 }
@@ -12,7 +12,7 @@ class ClassA extends AccessSpecifier {
 class ClassB extends ClassA {
     constructor() {
         super();
-        var shared = this.$protected; // access protected derivation space
+        var shared = this.$protected; // access protected namespace
         shared.msg = 'New Message'; // overrides what ClassA set
     }
 }
