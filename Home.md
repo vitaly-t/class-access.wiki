@@ -1,4 +1,4 @@
-## Accessing protected members
+### protected members
 
 ```js
 class Parent extends AccessSpecifier {
@@ -18,7 +18,7 @@ class Child extends ClassA {
 }
 ```
 
-## Accessing private members
+### private members
 
 ```js
 class Parent extends AccessSpecifier {
@@ -38,7 +38,7 @@ class Child extends Parent {
 }
 ```
 
-## Sealed classes
+### sealed classes
 
 ```js
 class ClassA extends AccessSpecifier {
