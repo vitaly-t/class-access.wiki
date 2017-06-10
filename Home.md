@@ -37,3 +37,12 @@ class Child extends Parent {
     }
 }
 ```
+
+## Sealed classes
+
+class ClassA extends AccessSpecifier {
+    constructor() {
+        super();
+        this.sealClass(ClassA); // prevent any derivation
+    }
+}
