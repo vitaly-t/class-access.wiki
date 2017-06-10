@@ -4,16 +4,16 @@
 class ClassA extends AccessSpecifier {
     constructor() {
         super();
-        var shared = this.$protected; // access protected namespace
-        shared.msg = 'Hello World!';
+        let a = this.$protected; // access protected namespace
+        a.msg = 'Hello World!';
     }
 }
 
 class ClassB extends ClassA {
     constructor() {
         super();
-        var shared = this.$protected; // access protected namespace
-        shared.msg = 'New Message'; // overrides what ClassA set
+        let a = this.$protected; // access protected namespace
+        a.msg = 'New Message'; // overrides what ClassA set
     }
 }
 ```
