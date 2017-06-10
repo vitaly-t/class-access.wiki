@@ -43,10 +43,16 @@ class Child extends Parent {
 A sealed class cannot be derived from (cannot be extended). Any attempt to extend such a class will result in an error during the object construction.
 
 ```js
-class ClassA extends AccessSpecifier {
+class Parent extends AccessSpecifier {
     constructor() {
         super();
-        this.sealClass(ClassA); // prevent any derivation from this class
+        this.sealClass(Parent); // prevent any derivation from this class
+    }
+}
+
+class Child extends Parent {
+    constructor() {
+        super(); // will throw TypeError: Class 'Parent' is non-extendable!'
     }
 }
 ```
