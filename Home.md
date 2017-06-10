@@ -17,3 +17,23 @@ class ClassB extends ClassA {
     }
 }
 ```
+
+## Accessing private members
+
+```js
+class ClassA extends AccessSpecifier {
+    constructor() {
+        super();
+        let p = this.$private(ClassA); // access private namespace of the class
+        p.msg = 'Hello World!'; // isolated value of the class
+    }
+}
+
+class ClassB extends ClassA {
+    constructor() {
+        super();
+        let p = this.$private(ClassA); // access private namespace of the class
+        p.msg = 'New Message'; // isolated value of the class
+    }
+}
+```
