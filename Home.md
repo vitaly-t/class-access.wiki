@@ -40,7 +40,7 @@ class Child extends Parent {
 
 ### sealed classes
 
-A sealed class cannot be derived from (cannot be extended). Any attempt to extend such a class will result in an error during the object construction.
+A sealed class cannot be extended. Any attempt to extend such a class will throw an error during the construction.
 
 ```js
 class Parent extends AccessSpecifier {
