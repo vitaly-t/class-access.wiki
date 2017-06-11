@@ -4,7 +4,7 @@ What this means is that it does not modify your class at all. Instead, it uses t
 
 The difference from the libraries that do override the class structure, is that while protected and private members are also hidden by the base class, they are not hidden physically, they can still be accessed, but to do so requires explicit access to the hidden namespaces `$protected` and `$private`.
 
-To put it otherwise, the library hides all the protected and private properties, but not from hacking into them, it considers the declarative approach to implementing protected/private class members to be sufficient.
+To put it otherwise, the library hides all the protected and private properties (they are not enumerable), but not from hacking into them, it considers the declarative approach to implementing protected/private class members to be sufficient.
 
 ### protected members
 
