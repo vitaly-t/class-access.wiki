@@ -1,3 +1,11 @@
+This library offers declarative approach to supporting protected and private members in ES6 classes, as opposed to hiding values physically, as done by some other libraries.
+
+What this means is that it does not modify your class at all. Instead, it uses the basic inheritance principle to extend your class with easy access to protected and private namespaces.
+
+The difference from the libraries that do override the class structure, is that while protected and private members are also hidden by the base class, they are not hidden physically, they can still be accessed, but to do so requires explicit access to the hidden namespaces `$protected` and `$private`.
+
+To put it otherwise, the library hides all the protected and private properties, but not from hacking into them, it considers the declarative approach to implementing protected/private class members to be sufficient.
+
 ### protected members
 
 `this.$protected` gives access to the protected namespace of the class hierarchy.
