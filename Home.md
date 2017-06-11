@@ -59,7 +59,7 @@ class Child extends Parent {
 
 ### properties
 
-Class `AccessSpecifier` exposes 2 properties:
+Properties exposed by class `AccessSpecifier`:
 
 * `className` - name of the bottom-level class in the derivation hierarchy
 * `isAbstract` - set when creating `AccessSpecifier` directly, as `new AccessSpecifier()`, rather than through inheritance.
