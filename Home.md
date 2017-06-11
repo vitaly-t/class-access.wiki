@@ -53,7 +53,7 @@ class Child extends Parent {
 ```
 You can in fact pass in any value into method `$private`, to access any number of private namespaces within the class. But the caution is advised not to create such namespaces that may be in use by other classes in the hierarchy, which would create a conflict.
 
-And if you call it without parameters - `this.$private()`, it will give access to the private namespace of the class at the bottom of the derivation hierarchy, provided that class uses its default private namespace as `this.$private(ClassName)`.
+And if you call it without parameters - `this.$private()`, it will give access to the default private namespace of the class at the bottom of the derivation hierarchy, i.e. default means that class uses it as `this.$private(ClassName)`.
 
 ### sealed classes
 
