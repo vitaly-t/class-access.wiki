@@ -97,3 +97,5 @@ Alternative libraries that implement private properties by overriding the class:
 * [private-class](https://github.com/parro-it/private-class)
 * [es6-class-privates](https://github.com/dash-/es6-class-privates)
 * [class-private-method-decorator](https://github.com/elado/class-private-method-decorator)
+* [local-scope](https://github.com/Dreamscapes/local-scope)
+* [create-internal](https://github.com/jokeyrhyme/create-internal.js)
