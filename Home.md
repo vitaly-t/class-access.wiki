@@ -51,6 +51,7 @@ class Child extends Parent {
     }
 }
 ```
+You can in fact pass in any value into method `$private`, to access any number of private namespaces within the class. But the caution is advised not to create such namespaces that may be in use by other classes in the hierarchy, which would create a conflict.
 
 ### sealed classes
 
