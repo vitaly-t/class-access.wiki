@@ -7,7 +7,7 @@
 
 ### intro
 
-This library offers declarative approach to supporting protected and private members in ES6 classes, as opposed to hiding values physically, as done by some other libraries.
+This library offers declarative approach to supporting protected and private members in ES6 classes, as opposed to hiding values physically, as done by most libraries.
 
 What this means is that it does not modify your class at all. Instead, it uses the basic inheritance principle to extend your class with easy access to protected and private namespaces.
 
