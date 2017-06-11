@@ -24,6 +24,8 @@ class Child extends ClassA {
 
 ### private members
 
+`this.$private(class)` gives access to the private/isolated namespace of the class.
+
 ```js
 class Parent extends AccessSpecifier {
     constructor() {
