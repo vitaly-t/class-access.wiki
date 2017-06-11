@@ -1,3 +1,7 @@
+* [intro](#intro)
+* [protected members](#protected-members)
+* [private members](#private-members)
+
 ### intro
 
 This library offers declarative approach to supporting protected and private members in ES6 classes, as opposed to hiding values physically, as done by some other libraries.
