@@ -2,6 +2,8 @@
 * [protected members](#protected-members)
 * [private members](#private-members)
 * [sealed classes](#sealed-classes)
+* [properties](#properties)
+* [links](#links)
 
 ### intro
 
