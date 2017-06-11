@@ -80,3 +80,9 @@ Properties exposed by class `AccessSpecifier`:
 
 * `className` - name of the bottom-level class in the derivation hierarchy
 * `isAbstract` - set `true` when creating `AccessSpecifier` directly, as `new AccessSpecifier()`, rather than through inheritance.
+
+### links
+
+Alternative libraries that implement private properties by completely overriding the class:
+
+* [private-class](https://github.com/parro-it/private-class)
