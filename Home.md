@@ -1,5 +1,9 @@
 ### protected members
 
+`this.$protected` gives access to the protected namespace of the class hierarchy.
+
+Protected namespace is shared across all classes in the derivation hierarchy.
+
 ```js
 class Parent extends AccessSpecifier {
     constructor() {
