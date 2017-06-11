@@ -38,7 +38,7 @@ class Child extends ClassA {
 class Parent extends AccessSpecifier {
     constructor() {
         super();
-        let p = this.$private(Parent); // access private namespace of the class
+        let p = this.$private(Parent); // access default private namespace of the class
         p.msg = 'Hello World!'; // isolated value of the class
     }
 }
@@ -46,7 +46,7 @@ class Parent extends AccessSpecifier {
 class Child extends Parent {
     constructor() {
         super();
-        let p = this.$private(Child); // access private namespace of the class
+        let p = this.$private(Child); // access default private namespace of the class
         p.msg = 'New Message'; // isolated value of the class
     }
 }
