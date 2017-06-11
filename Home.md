@@ -95,3 +95,4 @@ Properties exposed by class `AccessSpecifier`:
 Alternative libraries that implement private properties by completely overriding the class:
 
 * [private-class](https://github.com/parro-it/private-class)
+* [es6-class-privates](https://github.com/dash-/es6-class-privates)
