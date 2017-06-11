@@ -30,7 +30,7 @@ class Parent extends AccessSpecifier {
     }
 }
 
-class Child extends ClassA {
+class Child extends Parent {
     constructor() {
         super();
         let a = this.$protected; // access protected namespace
